@@ -1,10 +1,13 @@
-{ self, inputs, ... }: {
-  flake.nixosModules.nixvim = { pkgs, self, ... }: {
-    programs.nixvim = {
-      plugins.lualine = {
-        enable = true;
-        autoload = true;
+{ ... }:
+{
+  flake.nixosModules.nixvim =
+    { ... }:
+    {
+      programs.nixvim = {
+        plugins.lualine = {
+          enable = true;
+          autoload = true;
+        };
       };
     };
-  };
 }

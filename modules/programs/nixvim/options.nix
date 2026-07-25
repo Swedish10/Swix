@@ -28,7 +28,7 @@
         shiftwidth = 2;
         softtabstop = 2;
         expandtab = true;
-        smartindent = true;
+        smartindent = false;
         autoindent = true;
 
         ignorecase = true;

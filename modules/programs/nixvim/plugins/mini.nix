@@ -1,5 +1,5 @@
-{ self, inputs, ... }: {
-  flake.nixosModules.nixvim = { pkgs, self, lib, ... }: {
+{ ... }: {
+  flake.nixosModules.nixvim = { ... }: {
     programs.nixvim = {
       plugins = {
         mini = {

@@ -1,5 +1,5 @@
 { self, inputs, ... }: {
-  flake.nixosModules.nixvim = { pkgs, self, config, ... }: {
+  flake.nixosModules.nixvim = { pkgs, self, config, lib, ... }: {
     programs.nixvim = {
       plugins.treesitter = {
         enable = true;
@@ -15,6 +15,9 @@
         ];
 
         nixGrammars = true;
+
+        indent.enable = true;
+        highlight.enable = true;
       };
     };
   };

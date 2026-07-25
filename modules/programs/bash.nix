@@ -1,10 +1,12 @@
-{ self, inputs, ... }: {
-  flake.nixosModules.bash = { pkgs, ... }: {
+{ ... }: {
+  flake.nixosModules.bash = { ... }: {
     programs.bash = {
       enable = true;
 
       shellAliases = {
         n = "nvim";
+        gs = "git status";
+        lg = "lazygit";
       };
 
       promptInit = ''

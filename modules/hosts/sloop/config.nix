@@ -1,5 +1,5 @@
-{ self, inputs, ... }: {
-  flake.nixosModules.sloopConfiguration = { pkgs, config, ... }: {
+{ ... }: {
+  flake.nixosModules.sloopConfiguration = { ... }: {
     boot.loader.systemd-boot.enable = true;
     boot.loader.efi.canTouchEfiVariables = true;
 

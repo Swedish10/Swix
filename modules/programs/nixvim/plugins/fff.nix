@@ -12,7 +12,7 @@
         }
         {
           action = ":lua require('fff').live_grep()<CR>";
-          key = "<leader>ffg";
+          key = "<leader>fg";
           mode = "n";
         }
       ];

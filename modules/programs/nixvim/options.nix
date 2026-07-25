@@ -29,7 +29,7 @@
         softtabstop = 2;
         expandtab = true;
         smartindent = true;
-        autoindent = false;
+        autoindent = true;
 
         ignorecase = true;
         smartcase = true;

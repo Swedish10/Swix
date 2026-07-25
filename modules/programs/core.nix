@@ -1,7 +1,8 @@
-{ self, inputs, ... }: {
-  flake.nixosModules.corePrograms = { pkgs, lib, ... }: {
+{ ... }: {
+  flake.nixosModules.corePrograms = { pkgs, ... }: {
     environment.systemPackages = with pkgs; [
       git
+      lazygit
       tree
       fastfetch
       btop

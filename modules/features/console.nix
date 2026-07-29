@@ -1,15 +1,13 @@
 { self, inputs, ... }: {
   flake.nixosModules.console = { pkgs, config, ... }: {
-    services.kmscon.enable = true;
+    hardware.graphics.enable = true;
 
     services.kmscon = {
-      hwRender = true;
-      fonts = [
-        {
-          name = "JetBrainsMono Nerd Font Mono";
-          package = pkgs.nerd-fonts.jetbrains-mono;
-        }
-      ];
+      enable = true;
+      config = {
+        hwaccel = true;
+        font-name = "JetBrainsMono Nerd Font Mono";
+      };
     };
 
     environment.systemPackages = with pkgs; [

@@ -1,11 +1,10 @@
 { self, inputs, ... }: {
-  flake.nixosModules.armadaDisko = { inputs, ... }: {
-    modules = [ inputs.disko.nixosModules.disko ];
+  flake.diskoConfigurations.armadaDisko = {
+    imports = [ inputs.disko.nixosModules.disko ];
 
-    inputs.disko.devices = {
+    disko.devices = {
       disk = {
-        sda = {
-          device = "/dev/sda";
+        main = {
           type = "disk";
           content = {
             type = "gpt";
@@ -33,9 +32,8 @@
           };
         };
 
-        sdb = {
+        storage = {
           type = "disk";
-          device = "/dev/sdb";
           content = {
             type = "gpt";
             partitions = {
@@ -44,7 +42,7 @@
                 content = {
                   type = "filesystem";
                   format = "xfs";
-                  mountpoint = "/var/lib/";
+                  mountpoint = "/var/lib/ohara";
                 };
               };
             };

@@ -5,7 +5,6 @@
 
       packages = with pkgs; [
         nerd-fonts.jetbrains-mono
-        nerd-fonts.hurmit
       ];
 
       fontconfig = {

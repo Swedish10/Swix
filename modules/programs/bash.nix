@@ -4,9 +4,12 @@
       enable = true;
 
       shellAliases = {
+        ".." = "cd ./.";
+        swix = "cd ~/swix/";
         n = "nvim";
         gs = "git status";
-        lg = "lazygit";
+        lsa = "ls -la";
+        lol = "fortune | cowsay -f bud-frogs";
       };
 
       promptInit = ''

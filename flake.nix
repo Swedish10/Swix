@@ -11,6 +11,8 @@
 
     nixvim.url = "github:nix-community/nixvim";
 
+    svim.url = "github:Swedish10/nvim";
+
     disko.url = "github:nix-community/disko/latest";
   };
 

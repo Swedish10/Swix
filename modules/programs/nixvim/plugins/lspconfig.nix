@@ -48,6 +48,13 @@
             };
             lua_ls = {
               enable = true;
+              config = {
+                settings = {
+                  diagnostics = {
+                    globals = [ "vim" ];
+                  };
+                };
+              };
             };
             nixd = {
               enable = true;

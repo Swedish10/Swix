@@ -6,8 +6,9 @@
       self.nixosModules.user
       self.nixosModules.corePrograms
       self.nixosModules.nh
-      self.nixosModules.nixvim
       self.nixosModules.bash
+      # self.nixosModules.nixvim
+      inputs.svim.nixosModules.default
     ];
   };
 }

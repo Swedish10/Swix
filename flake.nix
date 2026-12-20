@@ -11,7 +11,10 @@
 
     nixvim.url = "github:nix-community/nixvim";
 
-    svim.url = "github:Swedish10/nvim";
+    svim = {
+      url = "github:Swedish10/nvim";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     disko.url = "github:nix-community/disko/latest";
   };

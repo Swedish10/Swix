@@ -9,6 +9,9 @@
       self.nixosModules.bash
       # self.nixosModules.nixvim
       inputs.svim.nixosModules.default
+      {
+        wrappers.neovim.enable = true;
+      }
     ];
   };
 }

@@ -1,8 +1,8 @@
 { self, inputs, ... }: {
-  flake.nixosConfigurations.sloop = inputs.nixpkgs.lib.nixosSystem {
+  flake.nixosConfigurations.schooner = inputs.nixpkgs.lib.nixosSystem {
     modules = [
-      self.nixosModules.sloopConfiguration
-      self.nixosModules.sloopHardware
+      self.nixosModules.schoonerConfiguration
+      self.nixosModules.schoonerHardware
       self.nixosModules.user
       self.nixosModules.corePrograms
       self.nixosModules.nh

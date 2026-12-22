@@ -1,9 +1,9 @@
 { ... }: {
-  flake.nixosModules.sloopConfiguration = { ... }: {
+  flake.nixosModules.schoonerConfiguration = { ... }: {
     boot.loader.systemd-boot.enable = true;
     boot.loader.efi.canTouchEfiVariables = true;
 
-    networking.hostName = "sloop";
+    networking.hostName = "schooner";
 
     time.timeZone = "America/NewYork";
 

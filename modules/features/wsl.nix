@@ -3,7 +3,7 @@
     wsl = {
       enable = true;
       defaultUser = "swedish";
-      wslConf.network.hostname = "swixWSL";
+      wslConf.network.hostname = "sloop";
     };
   };
 }

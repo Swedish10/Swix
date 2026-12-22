@@ -7,11 +7,7 @@
       self.nixosModules.corePrograms
       self.nixosModules.nh
       self.nixosModules.bash
-      # self.nixosModules.nixvim
-      inputs.svim.nixosModules.default
-      {
-        wrappers.neovim.enable = true;
-      }
+      self.nixosModules.nvim
     ];
   };
 }

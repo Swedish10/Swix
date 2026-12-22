@@ -1,5 +1,5 @@
 { self, inputs, ... }: {
-  flake.nixosModules.swixWSLConfiguration = { pkgs, lib, ... }: {
+  flake.nixosModules.sloopConfiguration = { pkgs, lib, ... }: {
 
     # import modules here
     imports = [

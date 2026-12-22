@@ -1,7 +1,7 @@
 { self, inputs, ... }: {
-  flake.nixosConfigurations.swixWSL = inputs.nixpkgs.lib.nixosSystem {
+  flake.nixosConfigurations.sloop = inputs.nixpkgs.lib.nixosSystem {
     modules = [
-      self.nixosModules.swixWSLConfiguration
+      self.nixosModules.sloopConfiguration
       self.nixosModules.wsl
       self.nixosModules.user
       self.nixosModules.corePrograms
